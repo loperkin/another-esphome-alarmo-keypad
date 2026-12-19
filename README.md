@@ -99,7 +99,9 @@ If you're building a new keypad, I recommend using the custom PCB farther down t
 
 ## ESPHome Firmware
 
-The ESPHome configuration for the keypad is located in the **Firmware** folder.
+Match your buzzer to the firmware file. The [active buzzer configuration](Firmware/keypad%20active%20buzzer.yaml) covers the original version. The PCB version uses the [passive buzzer configuration](Firmware/Keypad%20Passive%20buzzer.yaml).
+
+[Wiring diagram](WiringDiagram.png) · [PCB files](PCB%20FILES/) · [Printable case](3D%20Print/) · [PIP Builds guide](https://pipbuilds.com/projects/alarm-keypad/)
 
 Take some time to read through the configuration before using it. You'll need to copy or modify the appropriate components for your own ESPHome device and Home Assistant installation.
 
@@ -118,7 +120,7 @@ Once the initial firmware has been installed, ESPHome can normally handle subseq
 
 ## Home Assistant & Alarmo
 
-Check out the **Automation Examples** included with the project.
+Start with the [keypad entry example](AutomationExamples/KeypadCodeEntered.yaml), then compare the [other automations](AutomationExamples/).
 
 The **key entered** automation is particularly important because it passes the PIN entered on the physical keypad to Alarmo.
 
@@ -186,7 +188,7 @@ It reduces the amount of point-to-point wiring required and makes the finished k
   <img width="45%" alt="Alarmo Keypad PCB Back" src="https://github.com/user-attachments/assets/f778a3d6-73c8-4dc4-976d-43beef11bbca" />
 </p>
 
-The PCB files are available in the **PCB** folder of this repository.
+The manufacturing files are in [PCB FILES](PCB%20FILES/).
 
 The PCB design is also available on [OSHWHub / OSHWLab](https://oshwlab.com/rockdown/another-esphome-alarmo-keypad).
 
@@ -211,11 +213,8 @@ Recommended starting settings:
 
 - **Material:** PLA or PETG
 - **Layer Height:** 0.20 mm
-- **Supports:** TBD
-- **Infill:** TBD
-- **Wall Loops:** TBD
 
-I'll update the recommended settings as the enclosure continues to be refined and tested.
+Support placement, infill and wall count still need testing. Preview the front and back separately in your slicer before printing.
 
 ## Finished Keypad
 
